@@ -136,7 +136,7 @@
 3.10.1 Современные стандарты разработки мобильных приложений: Material Design, Kotlin, Jetpack Compose. 
 3.10.2 Сетевые стандарты: HTTP/1.1, REST API. 
 # Диаграмма вариантов использования
-![ДВИ квалик drawio](https://github.com/user-attachments/assets/9c95d102-99e0-4f40-9eb8-3540f7e4874b)
+![ДВИ квалик3 drawio](https://github.com/user-attachments/assets/8d4c3fe7-6451-42a3-9362-e4de3c5a67b3)
 # Диаграмма классов
 ![Диаграмма классов drawio](https://github.com/user-attachments/assets/e165a04f-b879-446a-ba7a-225d41a49bf1)
 # Диаграмма компонентов 
