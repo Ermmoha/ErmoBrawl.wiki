@@ -140,7 +140,8 @@
 # Диаграмма классов
 ![Диаграмма классов drawio](https://github.com/user-attachments/assets/e165a04f-b879-446a-ba7a-225d41a49bf1)
 # Диаграмма компонентов 
-![Диаграмма компонентов drawio](https://github.com/user-attachments/assets/0da707f7-6b73-42ce-a48a-7a5b6d31e353)
+![Диаграмма компонентов drawio](https://github.com/user-attachments/assets/9bf733a7-20de-4236-99cb-6cd471aa58e8)
+
 
 
 
