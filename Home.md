@@ -137,4 +137,8 @@
 3.10.2 Сетевые стандарты: HTTP/1.1, REST API. 
 # Диаграмма вариантов использования
 ![ДВИ квалик3 drawio](https://github.com/user-attachments/assets/b556fb43-7557-4c4a-853c-cc0c03338b35)
+# Диаграмма классов
+![Диаграмма классов drawio](https://github.com/user-attachments/assets/e165a04f-b879-446a-ba7a-225d41a49bf1)
+
+
 
