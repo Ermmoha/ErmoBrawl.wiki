@@ -143,6 +143,10 @@ API — инструмент для автоматического получе�
 # Диаграмма компонентов 
 ![Диаграмма компонентов drawio](https://github.com/user-attachments/assets/9bf733a7-20de-4236-99cb-6cd471aa58e8)
 
+# Диаграмма последовательностей
+![Диаграмма_последовательностей drawio](https://github.com/user-attachments/assets/7143755e-8736-4b16-8210-547aaff9e01c)
+
+
 
 
 
