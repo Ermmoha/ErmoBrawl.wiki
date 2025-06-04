@@ -135,7 +135,8 @@ API — инструмент для автоматического получе�
 3.10.2 Сетевые стандарты: HTTP/1.1, REST API. 
 
 # Диаграмма вариантов использования
-![ДВИ квалик3 drawio](https://github.com/user-attachments/assets/8d4c3fe7-6451-42a3-9362-e4de3c5a67b3)
+![ДВИ квалик3 drawio](https://github.com/user-attachments/assets/c444c15c-13e2-4809-9458-d8b7ba951191)
+
 
 # Диаграмма классов
 ![Диаграмма классов drawio](https://github.com/user-attachments/assets/e165a04f-b879-446a-ba7a-225d41a49bf1)
