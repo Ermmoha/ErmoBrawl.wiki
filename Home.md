@@ -175,7 +175,7 @@ API — инструмент для автоматического получе�
 
 Т9: 1-2-5-2-6
 ## Тест-кейсы
-![image](https://github.com/user-attachments/assets/7a520d80-cc05-4083-a62e-663d17d44e55)
+![image](https://github.com/user-attachments/assets/5b3f3301-5a6e-44d3-9671-5c89921802a0)
 ![image](https://github.com/user-attachments/assets/6e9c1200-1510-4a21-a861-4fc3a34cfe7f)
 
 
