@@ -147,6 +147,13 @@ API — инструмент для автоматического получе�
 # Диаграмма последовательностей
 ![Диаграмма_последовательностей drawio](https://github.com/user-attachments/assets/7143755e-8736-4b16-8210-547aaff9e01c)
 
+# Модульное тестирование
+Модульное тестирование было проведено с помощью Unit-тестов.
+## Тестируемые методы:
+![image](https://github.com/user-attachments/assets/d4184def-e221-4fda-be02-b133fe2d1aef)
+![image](https://github.com/user-attachments/assets/78cd4298-0ace-490f-bbc3-e3a90d31da05)
+## Результаты
+![image](https://github.com/user-attachments/assets/f9ca161d-4813-44df-b6ea-1c3a7e4a4b86)
 
 
 
