@@ -155,6 +155,28 @@ API — инструмент для автоматического получе�
 ## Результаты
 ![image](https://github.com/user-attachments/assets/f9ca161d-4813-44df-b6ea-1c3a7e4a4b86)
 
+# Интеграционное тестирование
+## Тестовый граф:
+![Интеграционное тестирование drawio](https://github.com/user-attachments/assets/450fd14f-64eb-437f-bd3f-569160aa768f)
+## Тестовые пути:
+Т1: 1-2-3-6
+
+Т2: 1-2-3-2-6
+
+Т3: 1-2-3-4-6
+
+Т4: 1-2-3-4-3-6
+
+Т6: 1-2-3-4-5-6
+
+Т7: 1-2-3-4-5-4-6
+
+Т8: 1-2-5-6
+
+Т9: 1-2-5-2-6
+## Тест-кейсы
+![image](https://github.com/user-attachments/assets/7a520d80-cc05-4083-a62e-663d17d44e55)
+![image](https://github.com/user-attachments/assets/6e9c1200-1510-4a21-a861-4fc3a34cfe7f)
 
 
 
