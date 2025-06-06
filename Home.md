@@ -177,7 +177,8 @@ API — инструмент для автоматического получе�
 ## Тест-кейсы
 ![image](https://github.com/user-attachments/assets/5b3f3301-5a6e-44d3-9671-5c89921802a0)
 ![image](https://github.com/user-attachments/assets/6e9c1200-1510-4a21-a861-4fc3a34cfe7f) 
-# [Руководство оператора.docx](https://github.com/user-attachments/files/20622878/default.docx)
+# Руководство оператора
+[Руководство оператора.docx](https://github.com/user-attachments/files/20622878/default.docx)
 
 
 
